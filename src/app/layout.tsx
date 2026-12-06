@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Space_Grotesk, JetBrains_Mono } from "next/font/google";
 import SmoothScroll from "@/components/SmoothScroll";
 import CursorFx from "@/components/CursorFx";
+import Reveals from "@/components/Reveals";
 import Intro from "@/components/Intro";
 import Nav from "@/components/Nav";
 import "./globals.css";
@@ -23,6 +24,7 @@ export default function RootLayout({
         <Intro />
         <SmoothScroll />
         <CursorFx />
+        <Reveals />
         <Nav />
         {children}
       </body>
