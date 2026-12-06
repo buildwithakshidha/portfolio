@@ -4,13 +4,14 @@ import ContactForm from "@/components/ContactForm";
 import GlowCard from "@/components/GlowCard";
 import Magnetic from "@/components/Magnetic";
 import { SITE } from "@/data/site";
+import Terminal from "@/components/Terminal";
+import { SKILLS } from "@/data/content";
 
 const sectionClass =
   "mx-auto min-h-[70vh] max-w-6xl px-6 py-24 md:px-16";
 const aboutClass = "mx-auto max-w-6xl px-6 py-24 md:px-16";
 const titleClass = "glow-text text-3xl font-bold text-cyan";
 
-// Draft skills. We will correct this list in Step 8.
 const SKILLS = [
   {
     title: "frontend",
@@ -26,7 +27,6 @@ const SKILLS = [
   },
 ];
 
-// TODO (Step 8): put your REAL numbers here. Items with value 0 stay hidden.
 const STATS = [
   { value: 0, label: "projects built" },
   { value: 0, label: "internships" },
