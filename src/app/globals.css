@@ -518,3 +518,94 @@ html.has-custom-cursor .cursor-dot {
   color: #05060f;
   background: var(--cyan);
 }
+
+/* ---------- Contact ---------- */
+.hire-btn {
+  display: grid;
+  place-items: center;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  text-align: center;
+  font-weight: 700;
+  color: #05060f;
+  background: linear-gradient(135deg, var(--cyan), var(--magenta));
+  box-shadow:
+    0 0 30px rgba(0, 240, 255, 0.5),
+    0 0 60px rgba(255, 43, 214, 0.3);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.field label {
+  font-family: var(--font-code), monospace;
+  font-size: 0.8rem;
+  color: var(--cyan);
+}
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  font: inherit;
+  color: var(--text);
+  background: rgba(5, 6, 15, 0.7);
+  border: 1px solid rgba(0, 240, 255, 0.25);
+  border-radius: 10px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.input::placeholder {
+  color: rgba(138, 147, 178, 0.7);
+}
+.input:focus {
+  outline: none;
+  border-color: var(--cyan);
+  box-shadow:
+    0 0 0 3px rgba(0, 240, 255, 0.15),
+    0 0 18px rgba(0, 240, 255, 0.25);
+}
+textarea.input {
+  min-height: 140px;
+  resize: vertical;
+}
+.hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+.send-btn {
+  padding: 14px 22px;
+  font-weight: 700;
+  color: #05060f;
+  background: var(--cyan);
+  border: 0;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 240, 255, 0.45);
+  transition: box-shadow 0.2s, opacity 0.2s;
+}
+.send-btn:hover,
+.send-btn:focus-visible {
+  box-shadow: 0 0 34px rgba(0, 240, 255, 0.8);
+}
+.send-btn:disabled {
+  opacity: 0.6;
+}
+.form-status {
+  min-height: 1.4em;
+  font-size: 0.9rem;
+  color: var(--cyan);
+}
+html.has-custom-cursor input,
+html.has-custom-cursor textarea {
+  cursor: text;
+}
+
+/* ---------- Stats ---------- */
+.stat-number {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--cyan);
+}
