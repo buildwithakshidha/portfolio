@@ -47,36 +47,18 @@ export default function Home() {
 
         <section id="about" className={aboutClass}>
           <h2 className={titleClass}>&gt; about me</h2>
-          <div className="mt-8 grid gap-10 md:grid-cols-[1.4fr_1fr]">
-            <div className="space-y-4 text-lg leading-relaxed text-muted">
-              <p>
-                I&apos;m a final-year engineering student who builds full stack
-                web apps. I work with React on the front end and FastAPI and
-                Python on the back end, and I like adding AI features where
-                they actually help users.
-              </p>
-              <p>
-                I care about fast, clean interfaces and APIs that are easy to
-                use. I&apos;m looking for full stack developer internships and
-                off-campus roles where I can ship real features and learn
-                quickly.
-              </p>
-            </div>
-
-            <ul className="grid gap-4">
-              <li className="glass-card">
-                <p className="card-label">&gt; focus</p>
-                <p className="card-value">Full Stack Development</p>
-              </li>
-              <li className="glass-card">
-                <p className="card-label">&gt; stack</p>
-                <p className="card-value">React · FastAPI · Python · MongoDB</p>
-              </li>
-              <li className="glass-card">
-                <p className="card-label">&gt; open to</p>
-                <p className="card-value">Internships · Off-campus roles</p>
-              </li>
-            </ul>
+          <div className="mt-8 max-w-3xl space-y-4 text-lg leading-relaxed text-muted">
+            <p>
+              I&apos;m a final-year engineering student who builds full stack
+              web apps. I work with React on the front end and FastAPI and
+              Python on the back end, and I like adding AI features where they
+              actually help users.
+            </p>
+            <p>
+              I care about fast, clean interfaces and APIs that are easy to
+              use. I&apos;m open to internships, full-time roles and freelance
+              projects where I can ship real features and learn quickly.
+            </p>
           </div>
         </section>
 
@@ -104,7 +86,11 @@ export default function Home() {
 
         <section id="contact" className={sectionClass}>
           <h2 className={titleClass}>&gt; contact</h2>
-          <ul className="mt-4 flex flex-col gap-2 text-muted">
+          <p className="status-badge mt-6">
+            <span className="status-dot" aria-hidden="true" />
+            Open to internships, full-time roles and freelance work
+          </p>
+          <ul className="mt-6 flex flex-col gap-2 text-muted">
             <li>
               <a href="https://github.com/buildwithakshidha">GitHub</a>
             </li>
