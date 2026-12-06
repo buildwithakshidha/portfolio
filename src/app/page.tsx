@@ -13,15 +13,17 @@ export default function Home() {
           <p className="text-xl text-muted md:text-2xl">Full Stack Developer</p>
         </div>
 
-        <div className="photo-frame w-64 md:w-96">
+        <div className="photo-stage w-64 md:w-96">
+          <div className="photo-halo" aria-hidden="true" />
           <Image
-            src="/profile.jpg"
+            src="/profile.webp"
             alt="Portrait of Akshidha RN"
-            width={500}
-            height={500}
+            fill
             priority
-            className="h-auto w-full"
+            sizes="(min-width: 768px) 384px, 256px"
+            className="photo-img"
           />
+          <span className="photo-tag">&gt; full_stack_dev</span>
         </div>
       </main>
     </>
