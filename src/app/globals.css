@@ -51,3 +51,18 @@ body {
     0 0 12px rgba(0, 240, 255, 0.6),
     0 0 40px rgba(0, 240, 255, 0.3);
 }
+
+/* Photo frame */
+.photo-frame {
+  padding: 3px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, var(--cyan), var(--magenta));
+  box-shadow:
+    0 0 40px rgba(0, 240, 255, 0.3),
+    0 0 80px rgba(255, 43, 214, 0.2);
+}
+.photo-frame img {
+  display: block;
+  border-radius: 21px;
+  object-fit: cover;
+}
