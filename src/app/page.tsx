@@ -2,6 +2,7 @@ import Image from "next/image";
 
 const sectionClass =
   "mx-auto min-h-[70vh] max-w-6xl px-6 py-24 md:px-16";
+const aboutClass = "mx-auto max-w-6xl px-6 py-24 md:px-16";
 const titleClass = "glow-text text-3xl font-bold text-cyan";
 
 export default function Home() {
@@ -41,7 +42,41 @@ export default function Home() {
               sizes="(min-width: 768px) 336px, 240px"
               className="photo-img"
             />
-            <span className="photo-tag">&gt; full_stack_dev</span>
+          </div>
+        </section>
+
+        <section id="about" className={aboutClass}>
+          <h2 className={titleClass}>&gt; about me</h2>
+          <div className="mt-8 grid gap-10 md:grid-cols-[1.4fr_1fr]">
+            <div className="space-y-4 text-lg leading-relaxed text-muted">
+              <p>
+                I&apos;m a final-year engineering student who builds full stack
+                web apps. I work with React on the front end and FastAPI and
+                Python on the back end, and I like adding AI features where
+                they actually help users.
+              </p>
+              <p>
+                I care about fast, clean interfaces and APIs that are easy to
+                use. I&apos;m looking for full stack developer internships and
+                off-campus roles where I can ship real features and learn
+                quickly.
+              </p>
+            </div>
+
+            <ul className="grid gap-4">
+              <li className="glass-card">
+                <p className="card-label">&gt; focus</p>
+                <p className="card-value">Full Stack Development</p>
+              </li>
+              <li className="glass-card">
+                <p className="card-label">&gt; stack</p>
+                <p className="card-value">React · FastAPI · Python · MongoDB</p>
+              </li>
+              <li className="glass-card">
+                <p className="card-label">&gt; open to</p>
+                <p className="card-value">Internships · Off-campus roles</p>
+              </li>
+            </ul>
           </div>
         </section>
 
