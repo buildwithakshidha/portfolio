@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Space_Grotesk, JetBrains_Mono } from "next/font/google";
+import SmoothScroll from "@/components/SmoothScroll";
+import Nav from "@/components/Nav";
 import "./globals.css";
 
 const head = Space_Grotesk({ subsets: ["latin"], variable: "--font-head" });
@@ -15,7 +17,11 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${head.variable} ${code.variable}`}>
-      <body>{children}</body>
+      <body>
+        <SmoothScroll />
+        <Nav />
+        {children}
+      </body>
     </html>
   );
 }
