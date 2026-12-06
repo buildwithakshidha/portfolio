@@ -1,3 +1,7 @@
+"use client";
+
+import { useState } from "react";
+
 const links = [
   { href: "#skills", label: "Skills" },
   { href: "#projects", label: "Projects" },
@@ -7,6 +11,8 @@ const links = [
 ];
 
 export default function Nav() {
+  const [open, setOpen] = useState(false);
+
   return (
     <>
       <a href="#home" className="skip-link">
@@ -16,14 +22,39 @@ export default function Nav() {
         <a href="#home" className="nav-logo">
           &lt;AR /&gt;
         </a>
-        <nav aria-label="Main">
+
+        <button
+          type="button"
+          className="nav-toggle"
+          aria-expanded={open}
+          aria-controls="nav-menu"
+          onClick={() => setOpen(!open)}
+        >
+          {open ? "Close" : "Menu"}
+        </button>
+
+        <nav
+          id="nav-menu"
+          aria-label="Main"
+          className={`nav-menu ${open ? "is-open" : ""}`}
+        >
           <ul className="nav-links">
             {links.map((l) => (
               <li key={l.href}>
-                <a href={l.href}>{l.label}</a>
+                <a href={l.href} onClick={() => setOpen(false)}>
+                  {l.label}
+                </a>
               </li>
             ))}
           </ul>
+          <a
+            href="/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="nav-cta"
+          >
+            Resume
+          </a>
         </nav>
       </header>
     </>

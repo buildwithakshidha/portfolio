@@ -55,8 +55,9 @@ body {
 /* ---------- Photo stage ---------- */
 .photo-stage {
   position: relative;
-  width: 100%;
+  width: clamp(15rem, 24vw, 21rem);
   aspect-ratio: 4 / 5;
+  flex-shrink: 0;
 }
 
 /* Glowing arch panel behind the cutout */
@@ -225,4 +226,68 @@ section[id] {
 .btn-ghost:hover {
   background: var(--magenta);
   color: #05060f;
+}
+
+/* ---------- Nav: more links + mobile menu ---------- */
+.nav-toggle {
+  font-family: var(--font-code), monospace;
+  font-size: 0.85rem;
+  color: var(--cyan);
+  padding: 6px 12px;
+  border: 1px solid rgba(0, 240, 255, 0.5);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+}
+.nav-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px 24px;
+  background: rgba(5, 6, 15, 0.95);
+  border-bottom: 1px solid rgba(0, 240, 255, 0.15);
+}
+.nav-menu.is-open {
+  display: flex;
+}
+.nav-menu .nav-links {
+  flex-direction: column;
+  gap: 14px;
+}
+.nav-cta {
+  align-self: flex-start;
+  padding: 8px 16px;
+  border: 1px solid var(--cyan);
+  border-radius: 6px;
+  color: var(--cyan);
+  box-shadow: 0 0 12px rgba(0, 240, 255, 0.35);
+  transition: background 0.2s, color 0.2s;
+}
+.nav-cta:hover,
+.nav-cta:focus-visible {
+  background: var(--cyan);
+  color: #000;
+}
+@media (min-width: 768px) {
+  .nav-toggle {
+    display: none;
+  }
+  .nav-menu {
+    display: flex;
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    gap: 28px;
+    padding: 0;
+    background: transparent;
+    border: 0;
+  }
+  .nav-menu .nav-links {
+    flex-direction: row;
+    gap: 24px;
+  }
 }

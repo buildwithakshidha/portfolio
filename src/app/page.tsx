@@ -15,7 +15,7 @@ export default function Home() {
         >
           <div className="flex flex-col items-start gap-4">
             <p className="font-mono text-sm text-cyan">&gt; hello, world</p>
-            <h1 className="glow-text text-5xl font-bold md:text-7xl">
+            <h1 className="glow-text whitespace-nowrap text-4xl font-bold sm:text-5xl md:text-6xl lg:text-7xl">
               Akshidha RN
             </h1>
             <p className="text-xl text-muted md:text-2xl">
@@ -24,28 +24,16 @@ export default function Home() {
             <p className="max-w-md text-muted">
               I build fast, modern web apps with React, FastAPI and Python.
             </p>
-            <div className="mt-2 flex flex-wrap gap-4">
-              <a href="#projects" className="btn btn-primary">
-                View Projects
-              </a>
-              <a
-                href="/resume.pdf"
-                download="Akshidha-RN-Resume.pdf"
-                className="btn btn-ghost"
-              >
-                Download Resume
-              </a>
-            </div>
           </div>
 
-          <div className="photo-stage w-64 md:w-80">
+          <div className="photo-stage">
             <div className="photo-halo" aria-hidden="true" />
             <Image
               src="/profile.webp"
               alt="Portrait of Akshidha RN"
               fill
               priority
-              sizes="(min-width: 768px) 320px, 256px"
+              sizes="(min-width: 768px) 336px, 240px"
               className="photo-img"
             />
             <span className="photo-tag">&gt; full_stack_dev</span>
