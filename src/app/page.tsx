@@ -12,21 +12,6 @@ const sectionClass =
 const aboutClass = "mx-auto max-w-6xl px-6 py-24 md:px-16";
 const titleClass = "glow-text text-3xl font-bold text-cyan";
 
-const SKILLS = [
-  {
-    title: "frontend",
-    items: ["React", "Next.js", "TypeScript", "Tailwind CSS", "GSAP"],
-  },
-  {
-    title: "backend",
-    items: ["Python", "FastAPI", "Node.js", "REST APIs"],
-  },
-  {
-    title: "data & ai",
-    items: ["MongoDB", "RAG", "ML pipelines", "Sentiment analysis"],
-  },
-];
-
 const STATS = [
   { value: 0, label: "projects built" },
   { value: 0, label: "internships" },
