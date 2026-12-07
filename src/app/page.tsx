@@ -54,7 +54,7 @@ export default function Home() {
           id="home"
           className="mx-auto flex min-h-screen max-w-6xl flex-col-reverse items-center justify-center gap-10 px-6 pb-16 pt-28 md:flex-row md:justify-between md:px-16"
         >
-          <div className="flex flex-col items-start gap-4">
+          <div className="flex flex-col items-start gap-5">
             <p data-hero className="font-mono text-sm text-cyan">
               &gt; hello, world
             </p>
@@ -64,14 +64,29 @@ export default function Home() {
             >
               Akshidha RN
             </h1>
-            <p data-hero className="text-xl text-muted md:text-2xl">
+            <p data-hero className="text-xl font-semibold text-cyan md:text-2xl">
               Full Stack Developer
             </p>
-                <p data-hero className="max-w-md text-muted">
-              Where Algorithms Become Applications.
-            <p data-hero className="font-mono text-sm text-muted">
-              &gt; Chennai, Tamil Nadu
-            </p>   
+            <p data-hero className="max-w-md text-lg text-muted">
+              Where algorithms become applications.
+            </p>
+            <p data-hero className="max-w-md text-base text-muted">
+              I build web apps end to end, from the React interface to the
+              Python API, and add AI features like RAG chatbots on top.
+            </p>
+            <div data-hero className="flex flex-wrap gap-2">
+              <span className="chip">React</span>
+              <span className="chip">Next.js</span>
+              <span className="chip">FastAPI</span>
+              <span className="chip">Python</span>
+              <span className="chip">RAG</span>
+            </div>
+            <p
+              data-hero
+              className="mt-4 animate-pulse font-mono text-xs text-muted"
+            >
+              scroll ↓
+            </p>
           </div>
 
           <div data-hero className="photo-stage">
