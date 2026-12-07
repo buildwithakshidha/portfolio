@@ -20,7 +20,7 @@ export default function Nav() {
       </a>
       <header className="site-nav">
         <a href="#home" className="nav-logo">
-          &lt;AR /&gt;
+          &lt;RNA /&gt;
         </a>
 
         <button

@@ -9,7 +9,7 @@ export type Role = {
   proof: Proof[];
 };
 
-// Newest first. Only facts from your certificates and your own notes.
+// Newest first. Only facts from your certificates, repos and your own notes.
 export const EXPERIENCE: Role[] = [
   {
     company: "Oasis Infobyte (AICTE OIB-SIP)",
@@ -17,14 +17,16 @@ export const EXPERIENCE: Role[] = [
     period: "Sep 5 – Oct 15, 2026",
     mode: "Virtual",
     points: [
-      "Built five Python apps: a voice assistant, BMI calculator, password generator, weather app and a real-time chat app.",
-      "Used Flask and Flask-SocketIO, SQLite, tkinter and a weather API.",
+      "Completed all 5 tasks : voice assistant, BMI calculator, password generator, weather app and a real-time chat app.",
+      "Built a multi-room chat with login, message history and emoji using Flask, Flask-SocketIO and SQLite.",
+      "Made a BMI calculator with multi-user history and trend charts (tkinter, SQLite, Matplotlib), and a password generator using Python's secrets module.",
       "Recognised as a Star Performer and received a recommendation letter.",
     ],
     proof: [
       { label: "Completion", href: "/certs/oasis-completion.pdf" },
       { label: "Star Performer", href: "/certs/oasis-star-performer.pdf" },
       { label: "Recommendation", href: "/certs/oasis-recommendation.pdf" },
+      { label: "GitHub", href: "https://github.com/buildwithakshidha/OIBSIP" },
     ],
   },
   {
@@ -33,10 +35,16 @@ export const EXPERIENCE: Role[] = [
     period: "Aug 24 – Sep 24, 2026",
     mode: "Virtual",
     points: [
-      "Completed all assigned Python development tasks.",
-      "Published the work on GitHub.",
+      "Completed 13 tasks across three levels, from string handling, validators and a calculator to file handling.",
+      "Built a web scraper (requests and BeautifulSoup), a data visualisation tool (Pandas and Matplotlib) and a bulk file renamer.",
     ],
-    proof: [{ label: "Certificate", href: "/certs/cognifyz-internship.pdf" }],
+    proof: [
+      { label: "Certificate", href: "/certs/cognifyz-internship.pdf" },
+      {
+        label: "GitHub",
+        href: "https://github.com/buildwithakshidha/Cognifyz-Python-Internship",
+      },
+    ],
   },
   {
     company: "DecodeLabs",
@@ -44,18 +52,28 @@ export const EXPERIENCE: Role[] = [
     period: "Aug 20 – Sep 20, 2026",
     mode: "Virtual",
     points: [
-      "Built Thredd, an AI chatbot that remembers the conversation, using FastAPI and the Gemini API.",
-      "Deployed it live on Render.",
+      "Built Thredd, an AI chatbot with memory, using FastAPI and the Gemini API. It keeps history per session and drops the oldest turns so the model's limit is never exceeded.",
+      "Made an image generation CLI that creates many images at once with asyncio, with automatic retries.",
+      "Made a code reviewer CLI that finds bugs and writes the corrected code, with a strict output format check.",
     ],
-    proof: [{ label: "Certificate", href: "/certs/decodelabs-internship.pdf" }],
+    proof: [
+      { label: "Certificate", href: "/certs/decodelabs-internship.pdf" },
+      {
+        label: "GitHub",
+        href: "https://github.com/buildwithakshidha/Decode-Labs-internship",
+      },
+    ],
   },
   {
     company: "Autointelli",
     role: "AI/ML Intern",
     period: "Dec 16, 2025 – Jan 5, 2026",
-    mode: "Chennai",
-    // TODO: tell me what you built here and I will replace this line.
-    points: ["Completed an AI/ML internship training program."],
+    mode: "On-site, Chennai",
+    points: [
+      "Trained on MongoDB, connecting a frontend to a backend through APIs, and building dashboards.",
+      "Built a hardware monitoring system that tracks CPU, RAM and memory data and sends an alert when it finds an anomaly.",
+      "Worked on-site alongside the team's projects. This is where I first used APIs in my own work.",
+    ],
     proof: [{ label: "Letter", href: "/certs/autointelli-internship.pdf" }],
   },
 ];
