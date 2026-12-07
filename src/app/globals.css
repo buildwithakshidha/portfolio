@@ -940,9 +940,12 @@ a.chip:focus-visible {
   text-transform: uppercase;
   line-height: 0.88;
   letter-spacing: -0.02em;
-  font-size: clamp(3rem, 7vw, 8rem);
+  font-size: clamp(3rem, 6vw, 7rem);
   color: #fff;
   text-shadow: 0 0 40px rgba(0, 240, 255, 0.35);
+}
+.hero-giant-sm {
+  font-size: clamp(2.5rem, 5.2vw, 6rem);
 }
 .hero-outline {
   color: transparent;
@@ -965,4 +968,15 @@ a.chip:focus-visible {
 .social-dot:hover {
   background: rgba(0, 240, 255, 0.12);
   box-shadow: 0 0 16px rgba(0, 240, 255, 0.5);
+}
+
+.social-icon {
+  display: inline-flex;
+  color: #fff;
+  transition: color 0.2s, filter 0.2s, transform 0.2s;
+}
+.social-icon:hover {
+  color: #00f0ff;
+  filter: drop-shadow(0 0 8px rgba(0, 240, 255, 0.8));
+  transform: translateY(-2px);
 }

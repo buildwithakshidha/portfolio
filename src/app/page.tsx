@@ -52,100 +52,122 @@ export default function Home() {
       <main>
       <section
         id="home"
-        className="relative mx-auto flex min-h-screen max-w-7xl flex-col items-start gap-6 px-6 pb-16 pt-28 lg:block lg:h-screen lg:min-h-[700px] lg:gap-0 lg:pb-0 lg:pt-0"
+        className="relative mx-auto grid min-h-screen max-w-[1400px] items-center gap-10 px-6 pb-16 pt-28 lg:grid-cols-2 lg:gap-8 lg:px-8"
       >
-        {/* giant text, top-left */}
-        <h1
-          data-hero
-          className="hero-giant order-1 lg:absolute lg:left-6 lg:top-32"
-        >
-          <span className="sr-only">Akshidha RN, </span>
-          Full
-          <br />
-          Stack
-          <span className="sr-only"> Developer</span>
-        </h1>
+        {/* left: text */}
+        <div className="flex flex-col items-start gap-5">
+          <p data-hero className="font-mono text-sm text-cyan">
+            &gt; welcome to my portfolio
+          </p>
+          <h1
+            data-hero
+            className="glow-text whitespace-nowrap font-bold leading-none"
+            style={{ fontSize: "clamp(2.5rem, 5vw, 6rem)" }}
+          >
+            Akshidha RN
+          </h1>
+          <p
+            data-hero
+            className="text-2xl font-semibold text-cyan md:text-3xl"
+          >
+            Full Stack Developer
+          </p>
+          <p data-hero className="max-w-lg text-lg text-muted">
+            Where algorithms become applications.
+          </p>
 
-        {/* giant text, bottom-right */}
-        <p
-          data-hero
-          aria-hidden="true"
-          className="hero-giant hero-outline order-2 lg:absolute lg:bottom-10 lg:right-6"
-        >
-          Developer
-        </p>
+          <div data-hero className="mt-6">
+            <p className="font-mono text-xs uppercase tracking-widest text-muted">
+              Follow me
+            </p>
+            <div className="mt-4 flex items-center gap-6">
+              <a
+                href={SITE.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+                className="social-icon"
+              >
+                <svg
+                  width="26"
+                  height="26"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+              </a>
+              <a
+                href={SITE.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                className="social-icon"
+              >
+                <svg
+                  width="26"
+                  height="26"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect x="2" y="9" width="4" height="12" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </a>
+              <a
+                href={`mailto:${SITE.email}`}
+                aria-label="Email"
+                className="social-icon"
+              >
+                <svg
+                  width="26"
+                  height="26"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
 
-        {/* photo, center */}
-        <div className="order-3 flex w-full justify-center lg:absolute lg:inset-x-0 lg:top-24 lg:z-10">
-          <div data-hero className="photo-stage w-64 md:w-80 lg:w-[26rem]">
+        {/* right: photo */}
+        <div className="flex w-full justify-center lg:justify-end">
+          <div
+            data-hero
+            className="photo-stage"
+            style={{ width: "clamp(16rem, min(36vw, 56vh), 32rem)" }}
+          >
             <div className="photo-halo" aria-hidden="true" />
             <Image
               src="/profile.webp"
               alt="Portrait of Akshidha RN"
               fill
               priority
-              sizes="(min-width: 1024px) 416px, (min-width: 768px) 320px, 256px"
+              sizes="(min-width: 1024px) 512px, 256px"
               className="photo-img"
             />
           </div>
         </div>
-
-        {/* intro, bottom-left */}
-        <div
-          data-hero
-          className="order-4 max-w-xs lg:absolute lg:bottom-16 lg:left-6 lg:z-20"
-        >
-          <p className="font-mono text-sm text-cyan">&gt; hello, world</p>
-          <p className="mt-2 text-xl font-bold uppercase">
-            Hi, I am Akshidha RN
-          </p>
-          <p className="mt-3 text-sm leading-relaxed text-muted">
-            I build web apps end to end, from the React interface to the
-            Python API, and add AI features like RAG chatbots on top.
-          </p>
-        </div>
-
-        {/* socials + tagline, top-right */}
-        <div
-          data-hero
-          className="order-5 max-w-[15rem] lg:absolute lg:right-6 lg:top-32 lg:z-20"
-        >
-          <p className="font-mono text-xs uppercase tracking-widest text-muted">
-            Follow me
-          </p>
-          <div className="mt-3 flex gap-3">
-            <a
-              href={SITE.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="GitHub"
-              className="social-dot"
-            >
-              GH
-            </a>
-            <a
-              href={SITE.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LinkedIn"
-              className="social-dot"
-            >
-              in
-            </a>
-            <a
-              href={`mailto:${SITE.email}`}
-              aria-label="Email"
-              className="social-dot"
-            >
-              @
-            </a>
-          </div>
-          <p className="mt-4 text-sm text-muted">
-            Where algorithms become applications.
-          </p>
-        </div>
       </section>
-
         <section id="about" className={aboutClass}>
           <h2 data-reveal className={titleClass}>
             &gt; about me
