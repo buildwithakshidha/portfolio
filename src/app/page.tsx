@@ -50,57 +50,101 @@ export default function Home() {
       <div className="grid-bg" aria-hidden="true" />
       <div className="grid-bg" aria-hidden="true" />
       <main>
-        <section
-          id="home"
-          className="mx-auto flex min-h-screen max-w-6xl flex-col-reverse items-center justify-center gap-10 px-6 pb-16 pt-28 md:flex-row md:justify-between md:px-16"
+      <section
+        id="home"
+        className="relative mx-auto flex min-h-screen max-w-7xl flex-col items-start gap-6 px-6 pb-16 pt-28 lg:block lg:h-screen lg:min-h-[700px] lg:gap-0 lg:pb-0 lg:pt-0"
+      >
+        {/* giant text, top-left */}
+        <h1
+          data-hero
+          className="hero-giant order-1 lg:absolute lg:left-6 lg:top-32"
         >
-          <div className="flex flex-col items-start gap-5">
-            <p data-hero className="font-mono text-sm text-cyan">
-              &gt; hello, world
-            </p>
-            <h1
-              data-hero
-              className="glow-text whitespace-nowrap text-4xl font-bold sm:text-5xl md:text-6xl lg:text-7xl"
-            >
-              Akshidha RN
-            </h1>
-            <p data-hero className="text-xl font-semibold text-cyan md:text-2xl">
-              Full Stack Developer
-            </p>
-            <p data-hero className="max-w-md text-lg text-muted">
-              Where algorithms become applications.
-            </p>
-            <p data-hero className="max-w-md text-base text-muted">
-              I build web apps end to end, from the React interface to the
-              Python API, and add AI features like RAG chatbots on top.
-            </p>
-            <div data-hero className="flex flex-wrap gap-2">
-              <span className="chip">React</span>
-              <span className="chip">Next.js</span>
-              <span className="chip">FastAPI</span>
-              <span className="chip">Python</span>
-              <span className="chip">RAG</span>
-            </div>
-            <p
-              data-hero
-              className="mt-4 animate-pulse font-mono text-xs text-muted"
-            >
-              scroll ↓
-            </p>
-          </div>
+          <span className="sr-only">Akshidha RN, </span>
+          Full
+          <br />
+          Stack
+          <span className="sr-only"> Developer</span>
+        </h1>
 
-          <div data-hero className="photo-stage">
+        {/* giant text, bottom-right */}
+        <p
+          data-hero
+          aria-hidden="true"
+          className="hero-giant hero-outline order-2 lg:absolute lg:bottom-10 lg:right-6"
+        >
+          Developer
+        </p>
+
+        {/* photo, center */}
+        <div className="order-3 flex w-full justify-center lg:absolute lg:inset-x-0 lg:top-24 lg:z-10">
+          <div data-hero className="photo-stage w-64 md:w-80 lg:w-[26rem]">
             <div className="photo-halo" aria-hidden="true" />
             <Image
               src="/profile.webp"
               alt="Portrait of Akshidha RN"
               fill
               priority
-              sizes="(min-width: 768px) 336px, 240px"
+              sizes="(min-width: 1024px) 416px, (min-width: 768px) 320px, 256px"
               className="photo-img"
             />
           </div>
-        </section>
+        </div>
+
+        {/* intro, bottom-left */}
+        <div
+          data-hero
+          className="order-4 max-w-xs lg:absolute lg:bottom-16 lg:left-6 lg:z-20"
+        >
+          <p className="font-mono text-sm text-cyan">&gt; hello, world</p>
+          <p className="mt-2 text-xl font-bold uppercase">
+            Hi, I am Akshidha RN
+          </p>
+          <p className="mt-3 text-sm leading-relaxed text-muted">
+            I build web apps end to end, from the React interface to the
+            Python API, and add AI features like RAG chatbots on top.
+          </p>
+        </div>
+
+        {/* socials + tagline, top-right */}
+        <div
+          data-hero
+          className="order-5 max-w-[15rem] lg:absolute lg:right-6 lg:top-32 lg:z-20"
+        >
+          <p className="font-mono text-xs uppercase tracking-widest text-muted">
+            Follow me
+          </p>
+          <div className="mt-3 flex gap-3">
+            <a
+              href={SITE.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+              className="social-dot"
+            >
+              GH
+            </a>
+            <a
+              href={SITE.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              className="social-dot"
+            >
+              in
+            </a>
+            <a
+              href={`mailto:${SITE.email}`}
+              aria-label="Email"
+              className="social-dot"
+            >
+              @
+            </a>
+          </div>
+          <p className="mt-4 text-sm text-muted">
+            Where algorithms become applications.
+          </p>
+        </div>
+      </section>
 
         <section id="about" className={aboutClass}>
           <h2 data-reveal className={titleClass}>
