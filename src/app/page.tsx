@@ -175,27 +175,47 @@ export default function Home() {
           </div>
         </div>
       </section>
-        <section id="about" className={aboutClass}>
-          <h2 data-reveal className={titleClass}>
-            &gt; about me
+      <section id="about" className="mx-auto max-w-5xl px-6 py-24">
+        <div data-reveal>
+          <p className="font-mono text-sm text-cyan">&gt; about</p>
+          <h2 className="mt-3 text-3xl font-bold md:text-4xl">
+            Designer at heart, <span className="text-cyan">developer</span> by
+            choice.
           </h2>
-          <div
-            data-reveal
-            className="mt-8 max-w-3xl space-y-4 text-lg leading-relaxed text-muted"
-          >
-            <p>
-              I&apos;m a final-year engineering student who builds full stack
-              web apps. I work with React on the front end and FastAPI and
-              Python on the back end, and I like adding AI features where they
-              actually help users.
-            </p>
-            <p>
-              I care about fast, clean interfaces and APIs that are easy to
-              use. I&apos;m open to internships, full-time roles and freelance
-              projects where I can ship real features and learn quickly.
-            </p>
-          </div>
-        </section>
+        </div>
+
+        <div
+          data-reveal
+          className="mt-8 flex max-w-3xl flex-col gap-5 text-lg leading-relaxed text-muted"
+        >
+          <p>
+            I&apos;m a final-year Electronics and Communication Engineering
+            student. I have loved designing since I was a child, and that is
+            what pulled me into <span className="text-white">frontend and
+            UI/UX</span>, and then into full stack development.
+          </p>
+          <p>
+            I enjoy the whole path: a clean interface, an API behind it, and a
+            model that makes the product smarter. The{" "}
+            <span className="text-white">AI part is my favourite</span>,
+            because it is what makes a project stand out.
+          </p>
+          <p>
+            I&apos;m proudest of two projects.{" "}
+            <span className="text-white">Thredd</span> is an AI chatbot I
+            built coming from an ECE background, and it proved to me I can
+            build outside my branch. My{" "}
+            <span className="text-white">sentiment analysis system</span>{" "}
+            classifies comments so teams can act on them. It works in three
+            languages and picks up some sarcasm, where many models fail.
+          </p>
+          <p>
+            I like finding the shortest, cleanest way to finish a task, and I
+            enjoy juggling more than one thing at a time. I&apos;m looking for{" "}
+            <span className="text-white">internships and full-time roles</span>.
+          </p>
+        </div>
+      </section>
 
         <section id="skills" className={aboutClass}>
           <h2 data-reveal className={titleClass}>
