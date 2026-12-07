@@ -10,6 +10,7 @@ import { CERTS, EXPERIENCE } from "@/data/experience";
 import { SITE } from "@/data/site";
 import Intro from "@/components/Intro";
 import Reveals from "@/components/Reveals";
+import Typewriter from "@/components/Typewriter";
 
 const sectionClass =
   "mx-auto min-h-[70vh] max-w-6xl px-6 py-24 md:px-16";
@@ -70,7 +71,13 @@ export default function Home() {
             data-hero
             className="text-2xl font-semibold text-cyan md:text-3xl"
           >
-            Full Stack Developer
+            <Typewriter
+              roles={[
+                "Full Stack Developer",
+                "React & Next.js Developer",
+                "Python & FastAPI Developer",
+              ]}
+            />
           </p>
           <p data-hero className="max-w-lg text-lg text-muted">
             Where algorithms become applications.
