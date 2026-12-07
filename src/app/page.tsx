@@ -67,9 +67,11 @@ export default function Home() {
             <p data-hero className="text-xl text-muted md:text-2xl">
               Full Stack Developer
             </p>
-            <p data-hero className="max-w-md text-muted">
-              I build fast, modern web apps with React, FastAPI and Python.
-            </p>
+                <p data-hero className="max-w-md text-muted">
+              Where Algorithms Become Applications.
+            <p data-hero className="font-mono text-sm text-muted">
+              &gt; Chennai, Tamil Nadu
+            </p>   
           </div>
 
           <div data-hero className="photo-stage">
@@ -111,15 +113,24 @@ export default function Home() {
           <h2 data-reveal className={titleClass}>
             &gt; skills
           </h2>
-          <ul className="mt-8 grid gap-6 md:grid-cols-3">
+          <p data-reveal className="mt-4 max-w-2xl text-muted">
+            Grouped by how a full stack app is built. Solid means I have built
+            with it. Dashed means I am still learning it.
+          </p>
+          <ul className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {SKILLS.map((s) => (
               <li key={s.title} data-reveal>
                 <GlowCard className="h-full">
                   <h3 className="card-label">&gt; {s.title}</h3>
                   <ul className="mt-4 flex flex-wrap gap-2">
                     {s.items.map((item) => (
-                      <li key={item} className="chip">
-                        {item}
+                      <li
+                        key={item.name}
+                        className={
+                          item.level === "learning" ? "chip chip-learning" : "chip"
+                        }
+                      >
+                        {item.name}
                       </li>
                     ))}
                   </ul>

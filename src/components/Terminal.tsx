@@ -101,7 +101,9 @@ function execute(raw: string): React.ReactNode {
           {SKILLS.map((s) => (
             <Line key={s.title}>
               <span className="term-key">{(s.title + ":").padEnd(12)}</span>
-              {s.items.join(", ")}
+              {s.items
+                .map((i) => i.name + (i.level === "learning" ? "*" : ""))
+                .join(", ")}
             </Line>
           ))}
         </div>

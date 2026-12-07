@@ -1,20 +1,53 @@
-export const SKILLS = [
+export type Level = "built" | "learning";
+export type Skill = { name: string; level: Level };
+export type SkillGroup = { title: string; items: Skill[] };
+
+const b = (name: string): Skill => ({ name, level: "built" });
+const l = (name: string): Skill => ({ name, level: "learning" });
+
+export const SKILLS: SkillGroup[] = [
+  {
+    title: "foundations",
+    items: [b("HTML5"), b("CSS3"), b("JavaScript (ES6+)"), b("Git & GitHub"), b("HTTP & REST")],
+  },
   {
     title: "frontend",
-    items: ["React", "Next.js", "TypeScript", "Tailwind CSS", "GSAP"],
+    items: [b("React"), b("Next.js"), b("Tailwind CSS"), b("GSAP"), l("TypeScript"), l("Vite")],
   },
   {
     title: "backend",
-    items: ["Python", "FastAPI", "Node.js", "REST APIs"],
+    items: [
+      b("Python"),
+      b("FastAPI"),
+      b("Flask"),
+      b("Node.js & Express"),
+      b("REST APIs"),
+      b("WebSockets"),
+      l("JWT auth"),
+    ],
   },
   {
-    title: "data & ai",
-    items: ["MongoDB", "RAG", "ML pipelines", "Sentiment analysis"],
+    title: "databases",
+    items: [b("MongoDB"), b("SQLite"), l("PostgreSQL"), l("SQLAlchemy")],
+  },
+  {
+    title: "deploy & devops",
+    items: [b("Render"), l("Docker"), l("GitHub Actions"), l("Vercel")],
+  },
+  {
+    title: "ai & data",
+    items: [
+      b("RAG"),
+      b("LLM APIs (Groq, Gemini)"),
+      b("Sentiment analysis"),
+      b("ML pipelines"),
+      l("LangChain"),
+      l("MCP"),
+    ],
   },
 ];
 
-// TODO (Step 8): replace with your real projects.
-// Only list projects you can demo or explain in an interview.
+// TODO: replace with your real projects when you send them.
 export const PROJECTS = [
   {
     name: "SentimentProject",
@@ -25,8 +58,7 @@ export const PROJECTS = [
   {
     name: "DocTrust",
     status: "planned",
-    summary:
-      "Document verification app. React, FastAPI, Postgres, Docker.",
+    summary: "Document verification app. React, FastAPI, Postgres, Docker.",
   },
   {
     name: "AgentProof",

@@ -925,3 +925,11 @@ a.chip:hover,
 a.chip:focus-visible {
   background: rgba(0, 240, 255, 0.15);
 }
+
+/* ---------- Skills: learning chips ---------- */
+.chip-learning {
+  color: var(--muted);
+  background: transparent;
+  border-style: dashed;
+  border-color: rgba(138, 147, 178, 0.5);
+}
