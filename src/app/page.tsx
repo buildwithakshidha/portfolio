@@ -179,8 +179,8 @@ export default function Home() {
         <div data-reveal>
           <p className="font-mono text-sm text-cyan">&gt; about</p>
           <h2 className="mt-3 text-3xl font-bold md:text-4xl">
-            Designer at heart, <span className="text-cyan">developer</span> by
-            choice.
+            I design it, build it, and make it{" "}
+            <span className="text-cyan">smart</span>.
           </h2>
         </div>
 
