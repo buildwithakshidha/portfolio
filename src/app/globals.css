@@ -729,3 +729,199 @@ html.has-custom-cursor textarea {
   background: rgba(0, 240, 255, 0.12);
 }
 
+/* ---------- Intro ---------- */
+html.intro-lock {
+  overflow: hidden;
+}
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 9980;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(circle at 20% 15%, rgba(123, 47, 255, 0.25), transparent 40%),
+    radial-gradient(circle at 80% 85%, rgba(255, 43, 214, 0.18), transparent 40%);
+}
+.intro-inner {
+  width: min(90vw, 28rem);
+  font-family: var(--font-code), monospace;
+}
+.intro-brand {
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--cyan);
+  text-shadow: 0 0 14px rgba(0, 240, 255, 0.7);
+}
+.intro-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+.intro-line {
+  opacity: 0;
+  transform: translateX(-8px);
+}
+.intro-line:last-child {
+  color: var(--cyan);
+}
+.intro-bar {
+  height: 4px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(0, 240, 255, 0.15);
+}
+.intro-bar-fill {
+  width: 0;
+  height: 100%;
+  background: linear-gradient(90deg, var(--magenta), var(--cyan));
+  box-shadow: 0 0 12px var(--cyan);
+}
+.intro-pct {
+  margin-top: 0.5rem;
+  text-align: right;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.intro-skip {
+  position: absolute;
+  right: 24px;
+  bottom: 24px;
+  padding: 6px 12px;
+  font-family: var(--font-code), monospace;
+  font-size: 0.8rem;
+  color: var(--muted);
+  background: transparent;
+  border: 1px solid rgba(138, 147, 178, 0.4);
+  border-radius: 6px;
+  cursor: pointer;
+}
+.intro-skip:hover,
+.intro-skip:focus-visible {
+  color: var(--cyan);
+  border-color: var(--cyan);
+}
+
+/* ---------- Timeline (line style) ---------- */
+.tl {
+  position: relative;
+  padding-left: 44px;
+}
+.tl-track,
+.tl-fill {
+  position: absolute;
+  left: 11px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  border-radius: 2px;
+}
+.tl-track {
+  background: rgba(0, 240, 255, 0.15);
+}
+.tl-fill {
+  background: linear-gradient(var(--cyan), var(--magenta));
+  box-shadow: 0 0 12px var(--cyan);
+  transform-origin: top;
+  transform: scaleY(0);
+}
+.tl-list {
+  display: grid;
+  gap: 56px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.tl-item {
+  position: relative;
+}
+.tl-node {
+  position: absolute;
+  top: 8px;
+  left: -39px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 2px solid rgba(0, 240, 255, 0.5);
+  transition: background 0.4s, border-color 0.4s, box-shadow 0.4s;
+}
+.tl-item.is-active .tl-node {
+  background: var(--cyan);
+  border-color: var(--cyan);
+  box-shadow:
+    0 0 14px var(--cyan),
+    0 0 0 6px rgba(0, 240, 255, 0.15);
+}
+.tl-meta {
+  font-family: var(--font-code), monospace;
+  font-size: 0.8rem;
+  color: var(--cyan);
+}
+.tl-role {
+  margin-top: 6px;
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.tl-item.is-active .tl-role {
+  text-shadow: 0 0 18px rgba(0, 240, 255, 0.25);
+}
+.tl-company {
+  margin-top: 2px;
+  font-family: var(--font-code), monospace;
+  color: var(--magenta);
+}
+.tl-points {
+  display: grid;
+  gap: 8px;
+  max-width: 42rem;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+}
+.tl-points li {
+  position: relative;
+  padding-left: 20px;
+}
+.tl-points li::before {
+  content: "›";
+  position: absolute;
+  left: 0;
+  color: var(--cyan);
+}
+.tl-proofs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.tl-link {
+  font-size: 0.9rem;
+  color: var(--cyan);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: rgba(0, 240, 255, 0.4);
+}
+.tl-link:hover,
+.tl-link:focus-visible {
+  text-decoration-color: var(--cyan);
+  text-shadow: 0 0 10px rgba(0, 240, 255, 0.8);
+}
+
+/* certificate links in Achievements */
+a.chip:hover,
+a.chip:focus-visible {
+  background: rgba(0, 240, 255, 0.15);
+}

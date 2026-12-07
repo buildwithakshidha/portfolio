@@ -8,6 +8,8 @@ import Timeline from "@/components/Timeline";
 import { SKILLS } from "@/data/content";
 import { CERTS, EXPERIENCE } from "@/data/experience";
 import { SITE } from "@/data/site";
+import Intro from "@/components/Intro";
+import Reveals from "@/components/Reveals";
 
 const sectionClass =
   "mx-auto min-h-[70vh] max-w-6xl px-6 py-24 md:px-16";
@@ -44,6 +46,8 @@ export default function Home() {
 
   return (
     <>
+      <Intro />
+      <div className="grid-bg" aria-hidden="true" />
       <div className="grid-bg" aria-hidden="true" />
       <main>
         <section
@@ -335,6 +339,7 @@ export default function Home() {
       <footer className="mx-auto max-w-6xl px-6 py-10 text-sm text-muted md:px-16">
         <p>© 2026 {SITE.name} · Built with Next.js, GSAP and Lenis</p>
       </footer>
+      <Reveals />
     </>
   );
 }
