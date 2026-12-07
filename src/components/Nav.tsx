@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import Magnetic from "@/components/Magnetic";
 
 const links = [
   { href: "#skills", label: "Skills" },
@@ -48,16 +47,6 @@ export default function Nav() {
               </li>
             ))}
           </ul>
-          <Magnetic>
-            <a
-              href="/resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="nav-cta"
-            >
-              Resume
-            </a>
-          </Magnetic>
         </nav>
       </header>
     </>

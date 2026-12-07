@@ -285,7 +285,7 @@ export default function Home() {
                   className="hire-btn"
                   href={`mailto:${SITE.email}?subject=Hello%20Akshidha`}
                 >
-                  Say hi ↗
+                  Hire me ↗
                 </a>
               </Magnetic>
 
