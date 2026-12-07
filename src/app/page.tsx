@@ -1,22 +1,23 @@
 import Image from "next/image";
-import CountUp from "@/components/CountUp";
 import ContactForm from "@/components/ContactForm";
+import CountUp from "@/components/CountUp";
 import GlowCard from "@/components/GlowCard";
 import Magnetic from "@/components/Magnetic";
-import { SITE } from "@/data/site";
 import Terminal from "@/components/Terminal";
+import Timeline from "@/components/Timeline";
 import { SKILLS } from "@/data/content";
+import { CERTS, EXPERIENCE } from "@/data/experience";
+import { SITE } from "@/data/site";
 
 const sectionClass =
   "mx-auto min-h-[70vh] max-w-6xl px-6 py-24 md:px-16";
 const aboutClass = "mx-auto max-w-6xl px-6 py-24 md:px-16";
 const titleClass = "glow-text text-3xl font-bold text-cyan";
 
+// Real numbers only. Items with value 0 stay hidden.
 const STATS = [
-  { value: 0, label: "projects built" },
-  { value: 0, label: "internships" },
-  { value: 0, label: "certificates" },
-  { value: 0, label: "hackathons" },
+  { value: EXPERIENCE.length, label: "internships completed" },
+  { value: CERTS.length, label: "certificates" },
 ];
 
 const PROCESS = [
@@ -129,20 +130,21 @@ export default function Home() {
             &gt; projects
           </h2>
           <p data-reveal className="mt-4 text-muted">
-            Projects come in Step 8.
+            My best projects are coming soon.
           </p>
         </section>
 
-        <section id="experience" className={sectionClass}>
+        <section id="experience" className={aboutClass}>
           <h2 data-reveal className={titleClass}>
             &gt; experience
           </h2>
-          <p data-reveal className="mt-4 text-muted">
-            Internships come in Step 8.
+          <p data-reveal className="mt-4 max-w-2xl text-muted">
+            Four virtual internships in Python and AI, completed in parallel.
+            Every line has a certificate you can open.
           </p>
 
           {stats.length > 0 && (
-            <ul className="mt-12 grid grid-cols-2 gap-6 md:grid-cols-4">
+            <ul className="mt-10 grid grid-cols-[repeat(auto-fit,minmax(9rem,14rem))] gap-6">
               {stats.map((s) => (
                 <li key={s.label} data-reveal>
                   <GlowCard className="h-full text-center">
@@ -155,6 +157,10 @@ export default function Home() {
               ))}
             </ul>
           )}
+
+          <div className="mt-12">
+            <Timeline />
+          </div>
 
           <h3 data-reveal className="mt-16 text-2xl font-bold text-cyan">
             &gt; how i work
@@ -172,13 +178,81 @@ export default function Home() {
           </ol>
         </section>
 
-        <section id="achievements" className={sectionClass}>
+        <section id="achievements" className={aboutClass}>
           <h2 data-reveal className={titleClass}>
             &gt; achievements
           </h2>
-          <p data-reveal className="mt-4 text-muted">
-            Certificates, hackathons and awards come in Step 8.
+
+          <div data-reveal className="mt-8">
+            <GlowCard>
+              <p className="card-label">&gt; star performer</p>
+              <h3 className="mt-2 text-xl font-semibold">
+                Star Performer, AICTE Oasis Infobyte Internship
+              </h3>
+              <p className="mt-2 text-muted">
+                Recognised for dedication and outstanding contributions, and
+                given a recommendation letter.
+              </p>
+              <ul className="mt-4 flex flex-wrap gap-2">
+                <li>
+                  <a
+                    className="chip"
+                    href="/certs/oasis-star-performer.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Award ↗
+                  </a>
+                </li>
+                <li>
+                  <a
+                    className="chip"
+                    href="/certs/oasis-recommendation.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Recommendation ↗
+                  </a>
+                </li>
+              </ul>
+            </GlowCard>
+          </div>
+
+          <h3 data-reveal className="mt-12 text-2xl font-bold text-cyan">
+            &gt; certificates
+          </h3>
+          <ul className="mt-6 grid gap-4 md:grid-cols-2">
+            {CERTS.map((c) => (
+              <li key={c.title} data-reveal>
+                <GlowCard className="h-full">
+                  <p className="card-label">&gt; {c.issuer}</p>
+                  <p className="mt-2 font-semibold">{c.title}</p>
+                  {c.href && (
+                    <a
+                      className="chip mt-3 inline-block"
+                      href={c.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      View ↗
+                    </a>
+                  )}
+                </GlowCard>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section id="terminal" className={aboutClass}>
+          <h2 data-reveal className={titleClass}>
+            &gt; terminal
+          </h2>
+          <p data-reveal className="mt-4 max-w-xl text-muted">
+            Explore my portfolio the developer way. Type a command or tap one.
           </p>
+          <div data-reveal className="mt-8">
+            <Terminal />
+          </div>
         </section>
 
         <section id="contact" className={aboutClass}>
