@@ -62,16 +62,26 @@ export const EXPERIENCE: Role[] = [
 
 export type Cert = { title: string; issuer: string; href?: string };
 
-// Titles come from your notes. Please check each one is exact.
+// Exact titles from the certificates. Strongest first.
 export const CERTS: Cert[] = [
+  // Internships
   { title: "Python Programming Internship", issuer: "Oasis Infobyte", href: "/certs/oasis-completion.pdf" },
   { title: "Python Development Internship", issuer: "Cognifyz", href: "/certs/cognifyz-internship.pdf" },
   { title: "Generative AI Virtual Internship", issuer: "DecodeLabs", href: "/certs/decodelabs-internship.pdf" },
   { title: "AI/ML Internship Training", issuer: "Autointelli", href: "/certs/autointelli-internship.pdf" },
-  { title: "Model Context Protocol (MCP)", issuer: "Anthropic" },
-  { title: "AI", issuer: "Simplilearn" },
-  { title: "AI DevOps Analyst", issuer: "Skill India" },
-  { title: "AI Data Engineering Analyst", issuer: "Skill India" },
-  { title: "SQL", issuer: "Infosys" },
-  { title: "Large Language Models", issuer: "NPTEL" },
+
+  // Skill tests and longer courses
+  { title: "REST API (Intermediate)", issuer: "HackerRank", href: "/certs/hackerrank-rest-api-intermediate.pdf" },
+  { title: "Java (Basic)", issuer: "HackerRank", href: "/certs/hackerrank-java-basic.pdf" },
+  // No link for NPTEL on purpose: the PDF shows a photo and roll number.
+  { title: "Introduction to Large Language Models (LLMs)", issuer: "NPTEL, IIT Madras" },
+  { title: "Introduction to Model Context Protocol", issuer: "Anthropic", href: "/certs/anthropic-intro-to-mcp.pdf" },
+  { title: "SQL Case Study - SQL Workshop", issuer: "Infosys Springboard", href: "/certs/infosys-sql-workshop.pdf" },
+
+  // Short courses
+  { title: "RAG Course for Beginners", issuer: "Simplilearn SkillUP", href: "/certs/simplilearn-rag-for-beginners.pdf" },
+  { title: "Introduction to Artificial Intelligence", issuer: "Simplilearn SkillUP", href: "/certs/simplilearn-intro-to-ai.pdf" },
+  { title: "AI - Data Engineering Analyst", issuer: "Skill India / NASSCOM", href: "/certs/skillindia-ai-data-engineering-analyst.pdf" },
+  { title: "AI DevOps Analyst", issuer: "Skill India / NASSCOM", href: "/certs/skillindia-ai-devops-analyst.pdf" },
+  { title: "Software Test Engineer", issuer: "Skill India / NASSCOM", href: "/certs/skillindia-software-test-engineer.pdf" },
 ];

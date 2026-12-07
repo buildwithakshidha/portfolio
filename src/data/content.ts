@@ -20,22 +20,23 @@ export const SKILLS: SkillGroup[] = [
       b("Python"),
       b("FastAPI"),
       b("Flask"),
-      b("Node.js & Express"),
       b("REST APIs"),
       b("WebSockets"),
+      l("Node.js & Express"),
+      l("Java (basics)"),
       l("JWT auth"),
     ],
   },
   {
     title: "databases",
-    items: [b("MongoDB"), b("SQLite"), l("PostgreSQL"), l("SQLAlchemy")],
+    items: [b("SQL"), b("MongoDB"), b("SQLite"), l("PostgreSQL"), l("SQLAlchemy")],
   },
   {
     title: "deploy & devops",
     items: [b("Render"), l("Docker"), l("GitHub Actions"), l("Vercel")],
   },
   {
-    title: "ai & data",
+    title: "ai engineering",
     items: [
       b("RAG"),
       b("LLM APIs (Groq, Gemini)"),
