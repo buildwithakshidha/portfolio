@@ -19,6 +19,7 @@ const titleClass = "glow-text text-3xl font-bold text-cyan";
 // Real numbers only. Items with value 0 stay hidden.
 const STATS = [
   { value: EXPERIENCE.length, label: "internships completed" },
+  { value: 30, label: "projects and tasks built" },
   { value: CERTS.length, label: "certificates" },
 ];
 

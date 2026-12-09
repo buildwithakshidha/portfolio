@@ -61,6 +61,20 @@ export default function Projects() {
           </li>
         ))}
       </ul>
+
+      <div data-reveal className="mt-12 flex flex-wrap items-center gap-4">
+        <a
+          className="contact-link"
+          href="/resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View my resume ↗
+        </a>
+        <p className="text-sm text-muted">
+          Internships and skills on one page.
+        </p>
+      </div>
     </section>
   );
 }
