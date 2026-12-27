@@ -1,4 +1,3 @@
-import Image from "next/image";
 import ContactForm from "@/components/ContactForm";
 import CountUp from "@/components/CountUp";
 import GlowCard from "@/components/GlowCard";
@@ -53,26 +52,25 @@ export default function Home() {
       <Intro />
       <div className="grid-bg" aria-hidden="true" />
       <main>
-        <section
+                <section
           id="home"
-          className="relative mx-auto grid min-h-screen max-w-[1400px] items-center gap-10 px-6 pb-16 pt-28 lg:grid-cols-2 lg:gap-8 lg:px-8"
+          className="relative mx-auto flex min-h-screen max-w-[1400px] flex-col items-center justify-center gap-6 px-6 pb-16 pt-28 text-center"
         >
-          {/* left: text */}
-          <div className="flex flex-col items-start gap-5">
-            <p data-hero className="font-mono text-sm text-cyan">
-              &gt; welcome to my portfolio
-            </p>
-            <h1
-              data-hero
-              className="glow-text whitespace-nowrap font-bold leading-none"
-              style={{ fontSize: "clamp(2.5rem, 5vw, 6rem)" }}
-            >
-              Akshidha RN
-            </h1>
-            <p
-              data-hero
-              className="text-2xl font-semibold text-cyan md:text-3xl"
-            >
+          <p data-hero className="font-mono text-sm text-cyan">
+            &gt; welcome to my portfolio
+          </p>
+          <h1
+            data-hero
+            className="glow-text whitespace-nowrap font-bold leading-none"
+            style={{ fontSize: "clamp(2.75rem, 8vw, 7.5rem)" }}
+          >
+            Akshidha RN
+          </h1>
+          <p
+            data-hero
+            className="text-2xl font-semibold text-cyan md:text-4xl"
+          >
+            <span className="sm:inline-block sm:min-w-[27ch] sm:text-left">
               <Typewriter
                 roles={[
                   "Full Stack Developer",
@@ -80,104 +78,84 @@ export default function Home() {
                   "Python & FastAPI Developer",
                 ]}
               />
-            </p>
-            <p data-hero className="max-w-lg text-lg text-muted">
-              Where algorithms become applications.
-            </p>
+            </span>
+          </p>
+          <p data-hero className="max-w-lg text-lg text-muted">
+            Where algorithms become applications.
+          </p>
 
-            <div data-hero className="mt-6">
-              <p className="font-mono text-xs uppercase tracking-widest text-muted">
-                Follow me
-              </p>
-              <div className="mt-4 flex items-center gap-6">
-                <a
-                  href={SITE.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="GitHub"
-                  className="social-icon"
+          <div data-hero className="mt-6">
+            <p className="font-mono text-xs uppercase tracking-widest text-muted">
+              Follow me
+            </p>
+            <div className="mt-4 flex items-center justify-center gap-6">
+              <a
+                href={SITE.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+                className="social-icon"
+              >
+                <svg
+                  width="26"
+                  height="26"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
                 >
-                  <svg
-                    width="26"
-                    height="26"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-                  </svg>
-                </a>
-                <a
-                  href={SITE.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="LinkedIn"
-                  className="social-icon"
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+              </a>
+              <a
+                href={SITE.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                className="social-icon"
+              >
+                <svg
+                  width="26"
+                  height="26"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
                 >
-                  <svg
-                    width="26"
-                    height="26"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-                    <rect x="2" y="9" width="4" height="12" />
-                    <circle cx="4" cy="4" r="2" />
-                  </svg>
-                </a>
-                <a
-                  href={`mailto:${SITE.email}`}
-                  aria-label="Email"
-                  className="social-icon"
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect x="2" y="9" width="4" height="12" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </a>
+              <a
+                href={`mailto:${SITE.email}`}
+                aria-label="Email"
+                className="social-icon"
+              >
+                <svg
+                  width="26"
+                  height="26"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
                 >
-                  <svg
-                    width="26"
-                    height="26"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                    <polyline points="22,6 12,13 2,6" />
-                  </svg>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          {/* right: photo */}
-          <div className="flex w-full justify-center lg:justify-end">
-            <div
-              data-hero
-              className="photo-stage"
-              style={{ width: "clamp(16rem, min(36vw, 56vh), 32rem)" }}
-            >
-              <div className="photo-halo" aria-hidden="true" />
-              <Image
-                src="/profile.webp"
-                alt="Portrait of Akshidha RN"
-                fill
-                priority
-                sizes="(min-width: 1024px) 512px, 256px"
-                className="photo-img"
-              />
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </a>
             </div>
           </div>
         </section>
-
         <section id="about" className="mx-auto max-w-5xl px-6 py-24">
           <div data-reveal>
             <p className="font-mono text-sm text-cyan">&gt; about</p>
