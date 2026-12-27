@@ -12,7 +12,7 @@ import Reveals from "@/components/Reveals";
 import Typewriter from "@/components/Typewriter";
 import Projects from "@/components/Projects";
 import Scramble from "@/components/Scramble";
-
+import PlayHub from "@/components/play/PlayHub";
 
 
 const aboutClass = "mx-auto max-w-6xl px-6 py-24 md:px-16";
@@ -364,6 +364,18 @@ export default function Home() {
             <Terminal />
           </div>
         </section>
+
+              <section id="play" className={aboutClass}>
+        <h2 className={titleClass}>
+          <Scramble text="> play" />
+        </h2>
+        <p className="mt-3 max-w-xl text-[#9aa3c7]">
+          Take a short break. A few small games I built with React and canvas.
+        </p>
+        <div className="mx-auto mt-10 max-w-2xl">
+          <PlayHub embedded />
+        </div>
+      </section>
 
         <section id="contact" className={aboutClass}>
           <p data-reveal className="status-badge">
