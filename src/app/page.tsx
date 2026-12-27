@@ -12,6 +12,9 @@ import Intro from "@/components/Intro";
 import Reveals from "@/components/Reveals";
 import Typewriter from "@/components/Typewriter";
 import Projects from "@/components/Projects";
+import Scramble from "@/components/Scramble";
+
+
 
 const aboutClass = "mx-auto max-w-6xl px-6 py-24 md:px-16";
 const titleClass = "glow-text text-3xl font-bold text-cyan";
@@ -223,7 +226,7 @@ export default function Home() {
 
         <section id="skills" className={aboutClass}>
           <h2 data-reveal className={titleClass}>
-            &gt; skills
+            <Scramble text="> skills" />
           </h2>
           <p data-reveal className="mt-4 max-w-2xl text-muted">
             Grouped by how a full stack app is built. Solid means I have built
@@ -258,7 +261,7 @@ export default function Home() {
 
         <section id="experience" className={aboutClass}>
           <h2 data-reveal className={titleClass}>
-            &gt; experience
+            <Scramble text="> experience" />
           </h2>
           <p data-reveal className="mt-4 max-w-2xl text-muted">
             Four internships in Python and AI. Each one has a proof you can
@@ -302,7 +305,7 @@ export default function Home() {
 
         <section id="achievements" className={aboutClass}>
           <h2 data-reveal className={titleClass}>
-            &gt; achievements
+            <Scramble text="> achievements" />
           </h2>
 
           <div
@@ -374,7 +377,7 @@ export default function Home() {
 
         <section id="terminal" className={aboutClass}>
           <h2 data-reveal className={titleClass}>
-            &gt; terminal
+            <Scramble text="> terminal" />
           </h2>
           <p data-reveal className="mt-4 max-w-xl text-muted">
             Explore my portfolio the developer way. Type a command or tap one.
@@ -475,6 +478,6 @@ export default function Home() {
         <p>© 2026 {SITE.name} · Built with Next.js, GSAP and Lenis</p>
       </footer>
       <Reveals />
-    </>
+          </>
   );
 }

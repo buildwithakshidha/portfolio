@@ -1,10 +1,12 @@
 import { PROJECTS } from "@/data/content";
+import Scramble from "@/components/Scramble";
+import GithubStats from "@/components/GithubStats";
 
 export default function Projects() {
   return (
     <section id="projects" className="mx-auto max-w-6xl px-6 py-24 md:px-16">
       <h2 data-reveal className="glow-text text-3xl font-bold text-cyan">
-        &gt; projects
+        <Scramble text="> projects" />
       </h2>
       <p data-reveal className="mt-4 max-w-2xl text-muted">
         Things I have built and can explain end to end. Each one links to its
@@ -62,6 +64,7 @@ export default function Projects() {
         ))}
       </ul>
 
+    <GithubStats />
       <div data-reveal className="mt-12 flex flex-wrap items-center gap-4">
         <a
           className="contact-link"
