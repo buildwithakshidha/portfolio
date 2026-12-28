@@ -14,7 +14,6 @@ import Projects from "@/components/Projects";
 import Scramble from "@/components/Scramble";
 import PlayHub from "@/components/play/PlayHub";
 
-
 const aboutClass = "mx-auto max-w-6xl px-6 py-24 md:px-16";
 const titleClass = "glow-text text-3xl font-bold text-cyan";
 
@@ -52,7 +51,7 @@ export default function Home() {
       <Intro />
       <div className="grid-bg" aria-hidden="true" />
       <main>
-                <section
+        <section
           id="home"
           className="relative mx-auto flex min-h-screen max-w-[1400px] flex-col items-center justify-center gap-6 px-6 pb-16 pt-28 text-center"
         >
@@ -134,6 +133,29 @@ export default function Home() {
                 </svg>
               </a>
               <a
+                href={SITE.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                className="social-icon"
+              >
+                <svg
+                  width="26"
+                  height="26"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+              </a>
+              <a
                 href={`mailto:${SITE.email}`}
                 aria-label="Email"
                 className="social-icon"
@@ -156,6 +178,7 @@ export default function Home() {
             </div>
           </div>
         </section>
+
         <section id="about" className="mx-auto max-w-5xl px-6 py-24">
           <div data-reveal>
             <p className="font-mono text-sm text-cyan">&gt; about</p>
@@ -365,17 +388,17 @@ export default function Home() {
           </div>
         </section>
 
-              <section id="play" className={aboutClass}>
-        <h2 className={titleClass}>
-          <Scramble text="> play" />
-        </h2>
-        <p className="mt-3 max-w-xl text-[#9aa3c7]">
-          Take a short break. A few small games I built with React and canvas.
-        </p>
-        <div className="mx-auto mt-10 max-w-2xl">
-          <PlayHub embedded />
-        </div>
-      </section>
+        <section id="play" className={aboutClass}>
+          <h2 className={titleClass}>
+            <Scramble text="> play" />
+          </h2>
+          <p className="mt-3 max-w-xl text-[#9aa3c7]">
+            Take a short break. A few small games I built with React and canvas.
+          </p>
+          <div className="mx-auto mt-10 max-w-2xl">
+            <PlayHub embedded />
+          </div>
+        </section>
 
         <section id="contact" className={aboutClass}>
           <p data-reveal className="status-badge">
@@ -443,6 +466,18 @@ export default function Home() {
                   <Magnetic>
                     <a
                       className="contact-link"
+                      href={SITE.instagram}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Instagram
+                    </a>
+                  </Magnetic>
+                </li>
+                <li>
+                  <Magnetic>
+                    <a
+                      className="contact-link"
                       href="/resume.pdf"
                       target="_blank"
                       rel="noopener noreferrer"
@@ -468,6 +503,6 @@ export default function Home() {
         <p>© 2026 {SITE.name} · Built with Next.js, GSAP and Lenis</p>
       </footer>
       <Reveals />
-          </>
+    </>
   );
 }
